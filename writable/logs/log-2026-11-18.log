@@ -1,0 +1,429 @@
+CRITICAL - 2026-11-18 07:38:36 --> CodeIgniter\Exceptions\RuntimeException: View themes, no current section.
+[Method: GET, Route: mahasiswa]
+in SYSTEMPATH\View\View.php on line 444.
+ 1 APPPATH\Views\mahasiswa\index.php(2): CodeIgniter\View\View->endSection()
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\laragon\\www\\ci4\\app\\Views\\mahasiswa\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('mahasiswa/index', [], true)
+ 5 APPPATH\Controllers\Home.php(14): view('mahasiswa/index')
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->mahasiswa()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 07:44:11 --> Error: Class "App\Models\MahasiswaModel" not found
+[Method: GET, Route: mahasiswa]
+in APPPATH\Controllers\Mahasiswa.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Mahasiswa->index()
+ 2 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 07:44:28 --> Error: Class "App\Models\MahasiswaModel" not found
+[Method: GET, Route: mahasiswa]
+in APPPATH\Controllers\Mahasiswa.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Mahasiswa->index()
+ 2 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 07:45:35 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\MahasiswaModel::getAll
+[Method: GET, Route: mahasiswa]
+in SYSTEMPATH\Model.php on line 758.
+ 1 APPPATH\Controllers\Mahasiswa.php(14): CodeIgniter\Model->__call('getAll', [])
+ 2 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Mahasiswa->index()
+ 3 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mahasiswa))
+ 4 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 08:42:01 --> Error: Class "App\Controllers\MataKuliahModel" not found
+[Method: GET, Route: matakuliah]
+in APPPATH\Controllers\MataKuliah.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\MataKuliah->index()
+ 2 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MataKuliah))
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 08:44:28 --> Error: Class "App\Controllers\MataKuliahModel" not found
+[Method: GET, Route: matakuliah]
+in APPPATH\Controllers\MataKuliah.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\MataKuliah->index()
+ 2 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MataKuliah))
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 08:48:18 --> Error: Class "App\Controllers\MataKuliahModel" not found
+[Method: GET, Route: matakuliah]
+in APPPATH\Controllers\MataKuliah.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\MataKuliah->index()
+ 2 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MataKuliah))
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 08:48:19 --> Error: Class "App\Controllers\MataKuliahModel" not found
+[Method: GET, Route: matakuliah]
+in APPPATH\Controllers\MataKuliah.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\MataKuliah->index()
+ 2 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MataKuliah))
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 08:50:18 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "mata_kuliah/index.php"
+[Method: GET, Route: matakuliah]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('mata_kuliah/index.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('mata_kuliah/index', [], true)
+ 3 APPPATH\Controllers\MataKuliah.php(18): view('mata_kuliah/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\MataKuliah->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MataKuliah))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 08:51:51 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "mata_kuliah/index.php"
+[Method: GET, Route: matakuliah]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('mata_kuliah/index.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('mata_kuliah/index', [], true)
+ 3 APPPATH\Controllers\MataKuliah.php(18): view('mata_kuliah/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\MataKuliah->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MataKuliah))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 08:51:53 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "mata_kuliah/index.php"
+[Method: GET, Route: matakuliah]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('mata_kuliah/index.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('mata_kuliah/index', [], true)
+ 3 APPPATH\Controllers\MataKuliah.php(18): view('mata_kuliah/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\MataKuliah->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MataKuliah))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 08:51:54 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "mata_kuliah/index.php"
+[Method: GET, Route: matakuliah]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('mata_kuliah/index.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('mata_kuliah/index', [], true)
+ 3 APPPATH\Controllers\MataKuliah.php(18): view('mata_kuliah/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\MataKuliah->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MataKuliah))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 08:53:36 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "mata_kuliah/index.php"
+[Method: GET, Route: matakuliah]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('mata_kuliah/index.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('mata_kuliah/index', [], true)
+ 3 APPPATH\Controllers\MataKuliah.php(18): view('mata_kuliah/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\MataKuliah->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MataKuliah))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 08:53:37 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "mata_kuliah/index.php"
+[Method: GET, Route: matakuliah]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('mata_kuliah/index.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('mata_kuliah/index', [], true)
+ 3 APPPATH\Controllers\MataKuliah.php(18): view('mata_kuliah/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\MataKuliah->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MataKuliah))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 08:55:57 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "mata_kuliah/index.php"
+[Method: GET, Route: matakuliah]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('mata_kuliah/index.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('mata_kuliah/index', [], true)
+ 3 APPPATH\Controllers\MataKuliah.php(18): view('mata_kuliah/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\MataKuliah->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MataKuliah))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 08:55:59 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "mata_kuliah/index.php"
+[Method: GET, Route: matakuliah]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('mata_kuliah/index.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('mata_kuliah/index', [], true)
+ 3 APPPATH\Controllers\MataKuliah.php(18): view('mata_kuliah/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\MataKuliah->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MataKuliah))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 08:56:14 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "mata_kuliah/index.php"
+[Method: GET, Route: matakuliah]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('mata_kuliah/index.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('mata_kuliah/index', [], true)
+ 3 APPPATH\Controllers\MataKuliah.php(18): view('mata_kuliah/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\MataKuliah->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MataKuliah))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 08:56:15 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "mata_kuliah/index.php"
+[Method: GET, Route: matakuliah]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('mata_kuliah/index.php')
+ 2 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('mata_kuliah/index', [], true)
+ 3 APPPATH\Controllers\MataKuliah.php(18): view('mata_kuliah/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\MataKuliah->index()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MataKuliah))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 08:56:40 --> Error: Class "App\Models\MataKuliahModel" not found
+[Method: GET, Route: matakuliah]
+in APPPATH\Controllers\MataKuliah.php on line 12.
+ 1 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\MataKuliah->index()
+ 2 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MataKuliah))
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 08:57:04 --> Error: Class "App\Models\MataKuliahModel" not found
+[Method: GET, Route: matakuliah]
+in APPPATH\Controllers\MataKuliah.php on line 12.
+ 1 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\MataKuliah->index()
+ 2 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MataKuliah))
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 08:57:05 --> Error: Class "App\Models\MataKuliahModel" not found
+[Method: GET, Route: matakuliah]
+in APPPATH\Controllers\MataKuliah.php on line 12.
+ 1 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\MataKuliah->index()
+ 2 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MataKuliah))
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 08:57:06 --> Error: Class "App\Models\MataKuliahModel" not found
+[Method: GET, Route: matakuliah]
+in APPPATH\Controllers\MataKuliah.php on line 12.
+ 1 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\MataKuliah->index()
+ 2 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MataKuliah))
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 09:02:03 --> Error: Class "App\Models\DosenModel" not found
+[Method: GET, Route: dosen]
+in APPPATH\Controllers\Dosen.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dosen->index()
+ 2 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dosen))
+ 3 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 09:02:08 --> Error: Call to undefined method CodeIgniter\Autoloader\Autoloader::extend()
+[Method: GET, Route: matakuliah]
+in APPPATH\Models\MataKuliahModel.php on line 1.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(340): include_once()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\laragon\\www\\ci4\\app\\Models\\MataKuliahModel.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\MataKuliahModel')
+ 4 APPPATH\Controllers\MataKuliah.php(11): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\MataKuliahModel')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\MataKuliah->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MataKuliah))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 09:04:15 --> Error: Call to undefined method CodeIgniter\Autoloader\Autoloader::extend()
+[Method: GET, Route: matakuliah]
+in APPPATH\Models\MataKuliahModel.php on line 1.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(340): include_once()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(320): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\laragon\\www\\ci4\\app\\Models\\MataKuliahModel.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\MataKuliahModel')
+ 4 APPPATH\Controllers\MataKuliah.php(11): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\MataKuliahModel')
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\MataKuliah->index()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MataKuliah))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 09:09:16 --> ErrorException: Undefined array key "nip"
+[Method: GET, Route: dosen]
+in APPPATH\Views\dosen\index.php on line 32.
+ 1 APPPATH\Views\dosen\index.php(32): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nip"', 'D:\\laragon\\www\\ci4\\app\\Views\\dosen\\index.php', 32)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\laragon\\www\\ci4\\app\\Views\\dosen\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('dosen/index', [], true)
+ 5 APPPATH\Controllers\Dosen.php(17): view('dosen/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dosen->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dosen))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 09:09:31 --> ErrorException: Undefined array key "nip"
+[Method: GET, Route: dosen]
+in APPPATH\Views\dosen\index.php on line 32.
+ 1 APPPATH\Views\dosen\index.php(32): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nip"', 'D:\\laragon\\www\\ci4\\app\\Views\\dosen\\index.php', 32)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\laragon\\www\\ci4\\app\\Views\\dosen\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('dosen/index', [], true)
+ 5 APPPATH\Controllers\Dosen.php(17): view('dosen/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dosen->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dosen))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 09:10:13 --> ErrorException: Undefined array key "nip"
+[Method: GET, Route: dosen]
+in APPPATH\Views\dosen\index.php on line 32.
+ 1 APPPATH\Views\dosen\index.php(32): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nip"', 'D:\\laragon\\www\\ci4\\app\\Views\\dosen\\index.php', 32)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\laragon\\www\\ci4\\app\\Views\\dosen\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('dosen/index', [], true)
+ 5 APPPATH\Controllers\Dosen.php(17): view('dosen/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dosen->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dosen))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 09:10:18 --> ErrorException: Undefined array key "nip"
+[Method: GET, Route: dosen]
+in APPPATH\Views\dosen\index.php on line 32.
+ 1 APPPATH\Views\dosen\index.php(32): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nip"', 'D:\\laragon\\www\\ci4\\app\\Views\\dosen\\index.php', 32)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\laragon\\www\\ci4\\app\\Views\\dosen\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('dosen/index', [], true)
+ 5 APPPATH\Controllers\Dosen.php(17): view('dosen/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dosen->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dosen))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 09:11:05 --> ErrorException: Undefined array key "nip"
+[Method: GET, Route: dosen]
+in APPPATH\Views\dosen\index.php on line 32.
+ 1 APPPATH\Views\dosen\index.php(32): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nip"', 'D:\\laragon\\www\\ci4\\app\\Views\\dosen\\index.php', 32)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\laragon\\www\\ci4\\app\\Views\\dosen\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('dosen/index', [], true)
+ 5 APPPATH\Controllers\Dosen.php(17): view('dosen/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dosen->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dosen))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 09:12:55 --> ErrorException: Undefined array key "nip"
+[Method: GET, Route: dosen]
+in APPPATH\Views\dosen\index.php on line 32.
+ 1 APPPATH\Views\dosen\index.php(32): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nip"', 'D:\\laragon\\www\\ci4\\app\\Views\\dosen\\index.php', 32)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\laragon\\www\\ci4\\app\\Views\\dosen\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('dosen/index', [], true)
+ 5 APPPATH\Controllers\Dosen.php(17): view('dosen/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dosen->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dosen))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 09:12:59 --> ErrorException: Undefined array key "nip"
+[Method: GET, Route: dosen]
+in APPPATH\Views\dosen\index.php on line 32.
+ 1 APPPATH\Views\dosen\index.php(32): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nip"', 'D:\\laragon\\www\\ci4\\app\\Views\\dosen\\index.php', 32)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\laragon\\www\\ci4\\app\\Views\\dosen\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('dosen/index', [], true)
+ 5 APPPATH\Controllers\Dosen.php(17): view('dosen/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dosen->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dosen))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 09:15:04 --> ErrorException: Undefined array key "nip"
+[Method: GET, Route: dosen]
+in APPPATH\Views\dosen\index.php on line 32.
+ 1 APPPATH\Views\dosen\index.php(32): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nip"', 'D:\\laragon\\www\\ci4\\app\\Views\\dosen\\index.php', 32)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\laragon\\www\\ci4\\app\\Views\\dosen\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('dosen/index', [], true)
+ 5 APPPATH\Controllers\Dosen.php(17): view('dosen/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dosen->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dosen))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')
+CRITICAL - 2026-11-18 09:15:09 --> ErrorException: Undefined array key "nip"
+[Method: GET, Route: dosen]
+in APPPATH\Views\dosen\index.php on line 32.
+ 1 APPPATH\Views\dosen\index.php(32): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nip"', 'D:\\laragon\\www\\ci4\\app\\Views\\dosen\\index.php', 32)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\laragon\\www\\ci4\\app\\Views\\dosen\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('dosen/index', [], true)
+ 5 APPPATH\Controllers\Dosen.php(17): view('dosen/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Dosen->index()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dosen))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\laragon\\www\\ci4\\public\\index.php')

@@ -14,4 +14,10 @@
     framework CodeIgniter 4.
 </p>
 
+<p> Nama : Alia Masrukhatur Rizkiyah</p>
+
+<p>NIM : 202457201010</p>
+
+<p>Prodi : Sistem Informasi</p>
+
 <?= $this->endSection() ?>
