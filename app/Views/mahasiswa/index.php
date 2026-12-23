@@ -34,6 +34,22 @@
     </thead>
 
     <tbody>
+        <div>
+            <h3>
+                Selamat Datang,
+                <?= esc(session()->get('nama')) ?>
+            </h3>
+
+            <p>
+                Username:
+                <?= esc(session()->get('username')) ?>
+            </p>
+
+            <a href="<?= site_url('logout') ?>">
+                Logout
+            </a>
+        </div>
+
 
         <?php if (empty($mahasiswa)): ?>
 

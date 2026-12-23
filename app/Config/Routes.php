@@ -13,23 +13,22 @@ $routes->get('matakuliah', 'MataKuliah::index');
 $routes->get('/tentang', 'Home::tentang');
 
 //MAHASISWA
-// Menampilkan seluruh mahasiswa
-$routes->get('mahasiswa', 'Mahasiswa::index');
+$routes->group('mahasiswa', ['filter' => 'auth'], function($routes) {
 
-// Menampilkan formulir tambah
-$routes->get('mahasiswa/create', 'Mahasiswa::create');
+    $routes->get('/', 'Mahasiswa::index');
 
-// Menyimpan data baru
-$routes->post('mahasiswa/store', 'Mahasiswa::store');
+    $routes->get('create', 'Mahasiswa::create');
 
-// Menampilkan formulir edit
-$routes->get('mahasiswa/edit/(:num)', 'Mahasiswa::edit/$1');
+    $routes->post('store', 'Mahasiswa::store');
 
-// Memproses perubahan data
-$routes->post('mahasiswa/update/(:num)', 'Mahasiswa::update/$1');
+    $routes->get('edit/(:num)', 'Mahasiswa::edit/$1');
 
-// Menghapus data
-$routes->post('mahasiswa/delete/(:num)', 'Mahasiswa::delete/$1');
+    $routes->post('update/(:num)', 'Mahasiswa::update/$1');
+
+    $routes->post('delete/(:num)', 'Mahasiswa::delete/$1');
+
+});
+
 
 //DOSEN
 // Menampilkan seluruh dosen
@@ -68,3 +67,7 @@ $routes->post('matakuliah/update/(:num)', 'MataKuliah::update/$1');
 
 // Menghapus data
 $routes->post('matakuliah/delete/(:num)', 'MataKuliah::delete/$1');
+
+$routes->get('/login', 'Auth::login');
+$routes->post('/proses-login', 'Auth::prosesLogin');
+$routes->get('/logout', 'Auth::logout');

@@ -10,7 +10,7 @@ class MataKuliahModel extends Model
     protected $primaryKey = 'id';
     protected $allowedFields = [
         'kode',
-        'nama',
+        'nama_mk',
         'sks'
     ];
     protected $returnType = 'array';
@@ -42,7 +42,7 @@ class MataKuliahModel extends Model
     {
         return $this->db
             ->table('matakuliah')
-            ->orderBy('nama', 'ASC')
+            ->orderBy('nama_mk', 'ASC')
             ->get()
             ->getResultArray();
     }

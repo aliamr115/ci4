@@ -24,7 +24,6 @@ class Mahasiswa extends BaseController
         return view('mahasiswa/index', $data);
     }
 
-    // Menampilkan formulir tambah
     public function create()
     {
         helper('form');
@@ -33,7 +32,6 @@ class Mahasiswa extends BaseController
             'title' => 'Tambah Mahasiswa'
         ]);
     }
-    // CREATE: Menyimpan data baru
     public function store()
     {
         $data = [
@@ -58,7 +56,6 @@ class Mahasiswa extends BaseController
             ->with('success', 'Data mahasiswa berhasil ditambahkan.');
     }
 
-    // Menampilkan formulir edit
     public function edit($id)
     {
         helper('form');
@@ -77,7 +74,6 @@ class Mahasiswa extends BaseController
         ]);
     }
 
-    // UPDATE: Memperbarui data
     public function update($id)
     {
         $mhs = $this->mahasiswaModel->find($id);
